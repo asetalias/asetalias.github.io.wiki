@@ -1,10 +1,10 @@
 # Building the website
 
-The website utilises StaticJinja to build and compile data and templates into a final static build. StaticJinja uses Jinja2 templating system, refer to Jinja2 website for template designer documentation.
+The website utilizes StaticJinja to build and compile data and templates into a final static build. StaticJinja uses Jinja2 templating system, refer to Jinja2 website for template designer documentation.
 
 ## Initial Steps
 
-When building for the first time, certain dependencies need to be installed to succesfully build the webiste.
+When building for the first time, certain dependencies need to be installed to successfully build the website.
 
 ### Create and activate a python virtual environment (Optional)
 
@@ -38,7 +38,7 @@ pip install -r requirements.txt
 ```
 
 ## Run build.py
-Run build.py to automatically build and render top level html files.
+Run build.py to automatically build and render top-level HTML files.
 ```
 python build.py
 ```
