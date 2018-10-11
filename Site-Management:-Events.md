@@ -24,7 +24,7 @@ For updating the current event,
 
 ### Step 2: Run the build script
 
-Once the JSON file is updated, run the build script to generate and update the respective files. You can now add, commit, push and submit the changes.
+Once the JSON file is updated, [run the build script](https://github.com/asetalias/asetalias.github.io/wiki/Building-the-Website) to generate and update the respective files. You can now add, commit, push and submit the changes.
 
 
 ### Default Event Data
